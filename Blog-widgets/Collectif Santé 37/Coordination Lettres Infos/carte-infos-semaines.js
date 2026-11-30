@@ -1536,7 +1536,7 @@
             //const regex = /^[A-Za-zÀ-ÿ\s]+$/;
             //const regex = /^[A-ZÀ-Ÿ0-9\s()]+$/;
             //const regex = /^(?:(?!\*)[A-Za-zÀ-ÖØ-öø-ÿ0-9 '()]+|[A-ZÀ-Ÿ0-9\s'()]+)$/
-            const regex_ville = /^.+\s+\(\s*\d{2}\s*\)$/;
+            const regex_ville = /^.+\s+\(\s*(\d{2,3}|2[AB])\s*\)$/i;
             const regex_blockGen = /^[\p{L}\s.,;:!?'"()\-–—]+$/
 
             // Option 2

@@ -840,7 +840,7 @@ $(document).ready(function() {
       //if (window.location.pathname == '/') $('.header-widget').css('visibility', 'hidden')
       $('.subscribe-button.pill-button').addClass('styled')
       $('#ACCEUIL-AlaUne').AlaUneFB4({
-        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7bXSOBj-cWCiyTuXMWDoPscmlw7yUkVMzLiJnnCaK7nDl9lJ8yPWh8n5UZAP_tSiWGm2iY3gw_u5QOeLI-RHf5JitHBFDUyH9LkE17h7Ml0qr0i6sZ3ypOPQ3ubrkThSaBlXD0oAMxtPwUmGlnfcxj3oHNBvdLE9INLLBVl9c7i884gtoT-hca9wIFEA/s1600/TRACT_25_NOV_26.jpg",
+        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwWPAusA3CHSGGsigSlBirfLFPFRqc0vVcvGwkuLB8q6c5OQyg5w4CkiQYW4no5-6zURNuOgZ9ElI91IBIduxxIyQYg4O8ipBny7rHekLEvTwUm7buk_kyst_9H0vo6oBBFV7S9q5kOYWE0iJ8V0NpnnObW7ADzCyQpkmViA8KV-lKS335gOglVAn_XlA/s1600/communique%CC%815novembreVD.jpg",
         fancyClass: {
           //baseClass: 'demain20200923AlaUneBaseClass',
           baseClass: 'articleFancyClass',
@@ -857,12 +857,12 @@ $(document).ready(function() {
           </ul> \
           <p style="color: red; text-align: center; font-size: 42px; line-height: 150%;"><b>samedi 15 juin à 10h<br />Place de la Liberté à Tours</b>.</p> \
           </div>'
-                  },*/
+                  },
           {
             dataType: "iframe",
             dataThumb: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7bXSOBj-cWCiyTuXMWDoPscmlw7yUkVMzLiJnnCaK7nDl9lJ8yPWh8n5UZAP_tSiWGm2iY3gw_u5QOeLI-RHf5JitHBFDUyH9LkE17h7Ml0qr0i6sZ3ypOPQ3ubrkThSaBlXD0oAMxtPwUmGlnfcxj3oHNBvdLE9INLLBVl9c7i884gtoT-hca9wIFEA/s1600/TRACT_25_NOV_26.jpg",
             dataSrc: "https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/articles pdf/TRACT_25_NOV_26.pdf"
-          },
+          },*/
           {
             dataType: "images",
             dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwWPAusA3CHSGGsigSlBirfLFPFRqc0vVcvGwkuLB8q6c5OQyg5w4CkiQYW4no5-6zURNuOgZ9ElI91IBIduxxIyQYg4O8ipBny7rHekLEvTwUm7buk_kyst_9H0vo6oBBFV7S9q5kOYWE0iJ8V0NpnnObW7ADzCyQpkmViA8KV-lKS335gOglVAn_XlA/s1600/communique%CC%815novembreVD.jpg"

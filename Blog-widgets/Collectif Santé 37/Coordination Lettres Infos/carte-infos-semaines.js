@@ -1536,7 +1536,7 @@
             //const regex = /^[A-Za-zÀ-ÿ\s]+$/;
             //const regex = /^[A-ZÀ-Ÿ0-9\s()]+$/;
             //const regex = /^(?:(?!\*)[A-Za-zÀ-ÖØ-öø-ÿ0-9 '()]+|[A-ZÀ-Ÿ0-9\s'()]+)$/
-            const regex_ville = /^.+\s+\(\s*(\d{2,3}|2[AB])\s*\)$/i;
+            const regex_ville = /^.+\s*\(\s*(\d{2,3}|2[AB])\s*\)$/i;
             const regex_blockGen = /^[\p{L}\s.,;:!?'"()\-–—]+$/
 
             // Option 2
@@ -1657,7 +1657,7 @@
             return $(this).find('span').filter(function() {
               const attrStyle = $(this).attr('style') || '';
               // Cherche le texte "color" suivi de "rgb(0,128,0)" avec ou sans espaces, ou "green"
-              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) ||
+              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) || /background-color\s*:\s*rgb\(\s*28\s*,\s*153\s*,\s*30\s*\)/i.test(attrStyle) ||
                 /color\s*:\s*green/i.test(attrStyle);
             }).length > 0;
           }).addClass("brevo-3-2 no-break-inside");
@@ -1668,7 +1668,7 @@
             return $(this).find('span').filter(function() {
               const attrStyle = $(this).attr('style') || '';
               // Cherche le texte "color" suivi de "rgb(0,128,0)" avec ou sans espaces, ou "green"
-              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) ||
+              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) || /background-color\s*:\s*rgb\(\s*28\s*,\s*153\s*,\s*30\s*\)/i.test(attrStyle) ||
                 /color\s*:\s*green/i.test(attrStyle);
             }).length > 0;
           }).addClass("brevo-3-2 no-break-inside");
@@ -1681,7 +1681,7 @@
             return $(this).find('span').filter(function() {
               const attrStyle = $(this).attr('style') || '';
               // Cherche le texte "color" suivi de "rgb(0,128,0)" avec ou sans espaces, ou "green"
-              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) ||
+              return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) || /background-color\s*:\s*rgb\(\s*28\s*,\s*153\s*,\s*30\s*\)/i.test(attrStyle) ||
                 /color\s*:\s*green/i.test(attrStyle);
             }).length > 0;
           }).addClass("brevo-3-2 no-break-inside");

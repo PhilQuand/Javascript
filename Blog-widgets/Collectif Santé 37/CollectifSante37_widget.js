@@ -840,7 +840,7 @@ $(document).ready(function() {
       //if (window.location.pathname == '/') $('.header-widget').css('visibility', 'hidden')
       $('.subscribe-button.pill-button').addClass('styled')
       $('#ACCEUIL-AlaUne').AlaUneFB4({
-        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwWPAusA3CHSGGsigSlBirfLFPFRqc0vVcvGwkuLB8q6c5OQyg5w4CkiQYW4no5-6zURNuOgZ9ElI91IBIduxxIyQYg4O8ipBny7rHekLEvTwUm7buk_kyst_9H0vo6oBBFV7S9q5kOYWE0iJ8V0NpnnObW7ADzCyQpkmViA8KV-lKS335gOglVAn_XlA/s1600/communique%CC%815novembreVD.jpg",
+        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGTKnxR3KSX7bhHgiqSDlJnmHIsvMvvweOGf_CGBlMvcGpD-xkZaWNLAS-DLNGrMcNO3ePdFOYV07j1yxcpcfQFGowbU4MwCLiKMdGHaoGNJNHjvA6p8Z3BcDA1ztF9RHSnTyj_COPnDMEq5pUKX1TgHRFLLNEimFajqkUYH_UBBzcXPF6JY6h4EEbl0/s1600/CHRU%20de%20Tours%20BLACK%20Friday%20sur%20les%20conditions%20de%20travail%281%29%20%281%29.png",
         fancyClass: {
           //baseClass: 'demain20200923AlaUneBaseClass',
           baseClass: 'articleFancyClass',
@@ -865,13 +865,13 @@ $(document).ready(function() {
           },*/
           {
             dataType: "images",
+            dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGTKnxR3KSX7bhHgiqSDlJnmHIsvMvvweOGf_CGBlMvcGpD-xkZaWNLAS-DLNGrMcNO3ePdFOYV07j1yxcpcfQFGowbU4MwCLiKMdGHaoGNJNHjvA6p8Z3BcDA1ztF9RHSnTyj_COPnDMEq5pUKX1TgHRFLLNEimFajqkUYH_UBBzcXPF6JY6h4EEbl0/s1600/CHRU%20de%20Tours%20BLACK%20Friday%20sur%20les%20conditions%20de%20travail%281%29%20%281%29.png"
+          },
+          {
+            dataType: "images",
             dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwWPAusA3CHSGGsigSlBirfLFPFRqc0vVcvGwkuLB8q6c5OQyg5w4CkiQYW4no5-6zURNuOgZ9ElI91IBIduxxIyQYg4O8ipBny7rHekLEvTwUm7buk_kyst_9H0vo6oBBFV7S9q5kOYWE0iJ8V0NpnnObW7ADzCyQpkmViA8KV-lKS335gOglVAn_XlA/s1600/communique%CC%815novembreVD.jpg"
           },           
-          /*{
-            dataType: "images",
-            dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYtmsxPKftvG4T08OVxGS_m3JKN1WPIwf9RPEoxR3GzD64OBSKbsVisBRX-QZEaqqW_i1IHJF2gkI2ZtLtlZXyTjvpXBmk0OTDYwdWow78QxXKhwR-GbBQTCTDro5NWFQVxkALafId8WHbtKbnbyP2clpFoTbSfLpPgZGjoqroK4VAJHuQ0HosSmUgGOg/s1600/TdfS%20tract%20sept%2026.jpg"
-          },
-           {
+           /*{
             dataType: "images",
             dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO4P0q8XpDO2qw_lS8rgHVHxRtj5fcvt7ftCrRCp0WWUYBIdfrK1fAKUZx8Rh-AoKfwx9eZYQmgx16nTy5MpOrY_kxVoe2rDVS2Sx3PaEcegLizkQRBBtExTxOZCTKRjXfRBgZGNemoVZ1pkJPp7p3BesG49DEhftmt0WmxHX98m63gzOpw9fjOUN1fJ0/s1600/TdfS%20tract%20sept%2026%20P2.jpg"
           },

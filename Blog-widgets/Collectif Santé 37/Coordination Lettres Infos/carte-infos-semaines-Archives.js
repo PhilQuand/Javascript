@@ -1,12 +1,16 @@
     var archi = [
                   {
+          svgInfos: ['Semaine 50', '07 dec.', 'au 13 dec.', '2026'],
+          idG: 'https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/Coordination Lettres Infos Semaine 2026/Semaine 50.html',
+        }, 
+                  {
           svgInfos: ['Semaine 49', '30 nov.', 'au 06 dec.', '2026'],
           idG: 'https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/Coordination Lettres Infos Semaine 2026/Semaine 49.html',
+          idGlinkID: 'PreviousLetters'
         }, 
                   {
           svgInfos: ['Semaine 48', '23 nov.', 'au 29 nov.', '2026'],
           idG: 'https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/Coordination Lettres Infos Semaine 2026/Semaine 48.html',
-          idGlinkID: 'PreviousLetters'
         }, 
                   {
           svgInfos: ['Semaine 47', '16 nov.', 'au 22 nov.', '2026'],

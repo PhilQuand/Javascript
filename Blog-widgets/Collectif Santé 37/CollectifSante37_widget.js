@@ -840,7 +840,7 @@ $(document).ready(function() {
       //if (window.location.pathname == '/') $('.header-widget').css('visibility', 'hidden')
       $('.subscribe-button.pill-button').addClass('styled')
       $('#ACCEUIL-AlaUne').AlaUneFB4({
-        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGTKnxR3KSX7bhHgiqSDlJnmHIsvMvvweOGf_CGBlMvcGpD-xkZaWNLAS-DLNGrMcNO3ePdFOYV07j1yxcpcfQFGowbU4MwCLiKMdGHaoGNJNHjvA6p8Z3BcDA1ztF9RHSnTyj_COPnDMEq5pUKX1TgHRFLLNEimFajqkUYH_UBBzcXPF6JY6h4EEbl0/s1600/CHRU%20de%20Tours%20BLACK%20Friday%20sur%20les%20conditions%20de%20travail%281%29%20%281%29.png",
+        src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWWPFte1EGJTAjppKp59De6PqSsAXPeXPOgPeT_gGxWFDiojQ1kCQHG6mI2OcwMF0vVajpz4-1GjduXbM5uvU0jr-9GNu74K_2E5nTDNtnFDrooiUGOjOKDJzoXk0WfqIfdOMHDXnlL3ZXh4jp6vWzjNz_OTNntvBe4MDT2euFCcsPTdUToNxxAEqHozs/s1600/flyerSanteRectoVerso.jpg",
         fancyClass: {
           //baseClass: 'demain20200923AlaUneBaseClass',
           baseClass: 'articleFancyClass',
@@ -859,13 +859,13 @@ $(document).ready(function() {
           </div>'
                   },
           {
-            dataType: "iframe",
-            dataThumb: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7bXSOBj-cWCiyTuXMWDoPscmlw7yUkVMzLiJnnCaK7nDl9lJ8yPWh8n5UZAP_tSiWGm2iY3gw_u5QOeLI-RHf5JitHBFDUyH9LkE17h7Ml0qr0i6sZ3ypOPQ3ubrkThSaBlXD0oAMxtPwUmGlnfcxj3oHNBvdLE9INLLBVl9c7i884gtoT-hca9wIFEA/s1600/TRACT_25_NOV_26.jpg",
-            dataSrc: "https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/articles pdf/TRACT_25_NOV_26.pdf"
-          },*/
-          {
             dataType: "images",
             dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGTKnxR3KSX7bhHgiqSDlJnmHIsvMvvweOGf_CGBlMvcGpD-xkZaWNLAS-DLNGrMcNO3ePdFOYV07j1yxcpcfQFGowbU4MwCLiKMdGHaoGNJNHjvA6p8Z3BcDA1ztF9RHSnTyj_COPnDMEq5pUKX1TgHRFLLNEimFajqkUYH_UBBzcXPF6JY6h4EEbl0/s1600/CHRU%20de%20Tours%20BLACK%20Friday%20sur%20les%20conditions%20de%20travail%281%29%20%281%29.png"
+          },*/
+          {
+            dataType: "iframe",
+            dataThumb: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWWPFte1EGJTAjppKp59De6PqSsAXPeXPOgPeT_gGxWFDiojQ1kCQHG6mI2OcwMF0vVajpz4-1GjduXbM5uvU0jr-9GNu74K_2E5nTDNtnFDrooiUGOjOKDJzoXk0WfqIfdOMHDXnlL3ZXh4jp6vWzjNz_OTNntvBe4MDT2euFCcsPTdUToNxxAEqHozs/s1600/flyerSanteRectoVerso.jpg",
+            dataSrc: "https://philquand.github.io/Javascript/Blog-widgets/Collectif Santé 37/articles pdf/flyerSanteRectoVerso.pdf"
           },
           {
             dataType: "images",

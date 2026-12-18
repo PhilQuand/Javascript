@@ -869,7 +869,7 @@ $(document).ready(function() {
           },
           {
             dataType: "images",
-            dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwWPAusA3CHSGGsigSlBirfLFPFRqc0vVcvGwkuLB8q6c5OQyg5w4CkiQYW4no5-6zURNuOgZ9ElI91IBIduxxIyQYg4O8ipBny7rHekLEvTwUm7buk_kyst_9H0vo6oBBFV7S9q5kOYWE0iJ8V0NpnnObW7ADzCyQpkmViA8KV-lKS335gOglVAn_XlA/s1600/communique%CC%815novembreVD.jpg"
+            dataSrc: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvhtyl8cv75VXCxCzkyHGrkbIKHJ5AD0WNlT8DiRSk7xtBP2m7kZhRGDzEBuI3dIKm_LcWLjrDOnfOokgUBdryF9HoLX7SVNVXlKevP7QdOU7xhnybFA9-UfzRXT0I7XRmZB5aDMWzGczl3suaPJSbYCgmYCn3q2DaV6RMDUSBOLM8rSojCximsPO96TM/s1600/communique%CC%81PLFSSVD.jpg"
           },           
            /*{
             dataType: "images",

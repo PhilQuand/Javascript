@@ -1557,14 +1557,14 @@
             const isColor = elColor == contCSS;
             if (isVille) {
               if (isColor) {
-                console.log("isContVille Ville trouvée : " + elCont + "elColor : " + elColor + "contCSS" + contCSS);
+                console.log("isContVille Ville trouvée : " + elCont + " elColor : " + elColor + " contCSS" + contCSS);
                 return 'isVille';
               }
             }
             else
             if (isblockGen) {
               if (isColor) {
-                console.log("isContVille blockGen trouvée: " + elCont + "elColor : " + elColor + "contCSS" + contCSS);
+                console.log("isContVille blockGen trouvée: " + elCont + " elColor : " + elColor + " contCSS" + contCSS);
                 return 'isblockGen';
               }
             }
@@ -1739,6 +1739,10 @@
           };
         });
         $('.isCity').each(function() {
+        
+          // supprime les espaces parasites autour des parenthèses du n° de département
+          this.textContent = this.textContent.replace(/\s*\(\s*([^()]*?)\s*\)/g, ' ($1)');
+          
           var $start = $(this);
       
           var endSelector = '.isCity, .markerGroupDeb, #Dossier';

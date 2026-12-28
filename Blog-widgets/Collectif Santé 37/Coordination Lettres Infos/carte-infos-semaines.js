@@ -1455,7 +1455,24 @@
                 }
               }).insertBefore($el);
             }
-            else if (elCont === '* Santé environnementale ...') {
+            //expression régulière pour savoir si une chaîne de caractères commence bien par * et se termine par ...
+            else if (/^\*.*\.\.\.$/.test(elCont)) {
+              contexteBrevo_2 = elCont;
+              if ($el.attr('id') == elCont) return false;
+              $el.attr('id', elCont); // Assigne l'ID en jQuery
+              const elTexteNettoye = $el.text().replace(/ /g, '-');
+              $el.closest('div').addClass(elTexteNettoye);
+              index = 6;
+
+              const elContNettoye = elCont.replace(/^\s*\*/, " *")      // un seul espace devant *
+                                          .replace(/\s+\.\.\.$/, "..."); // aucun espace devant ...
+              $el.text(elContNettoye)
+                .addClass("rubrique-new reçu sous-titre-1 brevo-3-1 isNotCity no-break-inside")
+                .wrapInner('<strong></strong>')
+                .removeAttr('style');
+              $el.find('strong').removeAttr('style')
+            }
+            /*else if (elCont === '* Santé environnementale ...') {
               contexteBrevo_2 = elCont;
               if ($el.attr('id') == elCont) return false;
               $el.attr('id', elCont); // Assigne l'ID en jQuery
@@ -1496,7 +1513,7 @@
                 .wrapInner('<strong></strong>')
                 .removeAttr('style');
               $el.find('strong').removeAttr('style')
-            }
+            }*/
             else if (elCont === 'CULTURE' || elCont === 'Culture') {
               contexteBrevo_1 = 'CULTURE';
               if ($el.attr('id') == elCont) return false;
@@ -1572,21 +1589,21 @@
           };
 
           function quelBG($element) {
-  var couleurTrouvee = null;
+            var couleurTrouvee = null;
 
-  // .find('*') parcourt toute la descendance dans l'ordre du DOM
-  $element.find('*').each(function() {
-    var bg = $(this).css('background-color');
+            // .find('*') parcourt toute la descendance dans l'ordre du DOM
+            $element.find('*').each(function() {
+              var bg = $(this).css('background-color');
 
-    // On vérifie si la couleur est définie et n'est pas transparente
-    if (bg && bg !== 'transparent' && bg !== 'rgba(0, 0, 0, 0)') {
-      couleurTrouvee = bg;
-      return false; // Coupe la boucle .each() immédiatement
-    }
-  });
+              // On vérifie si la couleur est définie et n'est pas transparente
+              if (bg && bg !== 'transparent' && bg !== 'rgba(0, 0, 0, 0)') {
+                couleurTrouvee = bg;
+                return false; // Coupe la boucle .each() immédiatement
+              }
+            });
 
-  return couleurTrouvee;
-}
+            return couleurTrouvee;
+          }          
 
   function defContBrevo($el) {
   const elCont = $el.text().trim();
@@ -1650,7 +1667,18 @@
       }
       break;
     case 'NOUS AVONS REÇU...':
-      switch (contexteBrevo_2) {
+      if (/^\*.*\.\.\.$/.test(contexteBrevo_2)) {
+        $el.filter(function() {
+          return $(this).find('span').filter(function() {
+            const attrStyle = $(this).attr('style') || '';
+            // Cherche le texte "color" suivi de "rgb(0,128,0)" avec ou sans espaces, ou "green"
+            return /color\s*:\s*rgb\(\s*0\s*,\s*128\s*,\s*0\s*\)/i.test(attrStyle) || /background-color\s*:\s*rgb\(\s*28\s*,\s*153\s*,\s*30\s*\)/i.test(attrStyle) ||
+              /color\s*:\s*green/i.test(attrStyle);
+          }).length > 0;
+        }).addClass("brevo-3-2 no-break-inside");
+        $el.find('strong span').removeAttr('style')
+      }
+      /*switch (contexteBrevo_2) {
     
         case '* Santé environnementale ...':
           $el.filter(function() {
@@ -1689,7 +1717,7 @@
           //console.log('Invitation color : ' + $el.find('span').attr('color'));
           $el.find('strong span').removeAttr('style')
           break;
-     }
+     }*/
       break;
     case 'CULTURE':
   }
@@ -1793,8 +1821,8 @@
         }
         $('#debReçu').nextUntil('#divBrevo').addBack().wrapAll('<div id="contReçuCulture"></div id="finReçuCulture">');
         
-        $('[id="* Santé environnementale ..."]').nextUntil('[id^="* "]').addBack().wrapAll('<div id="debSantéEnv"></div id="finSantéEnv">');
-        $('[id="* Invitation ..."]').nextUntil('[id^="* "]').addBack().wrapAll('<div id="debInvitation"></div id="finInvitation">');
+        //$('[id="* Santé environnementale ..."]').nextUntil('[id^="* "]').addBack().wrapAll('<div id="debSantéEnv"></div id="finSantéEnv">');
+        //$('[id="* Invitation ..."]').nextUntil('[id^="* "]').addBack().wrapAll('<div id="debInvitation"></div id="finInvitation">');
         
 
        

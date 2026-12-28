@@ -1869,6 +1869,7 @@
         corpsLettre.html(corpsLettreHTML
           .replace(/><(p|h\d|div|table|title|style)/g, '>\n<$1')
           .replace(/<(p|h\d|div|table)(.*?)><br><\n\1>/g, '')
+          .replace(/<br\s*\/?>/gi,'<span style="display:block"></span>')
         );
         corpsLettre.removeClass('Brevo')
         corpsLettre.removeAttr('id')
